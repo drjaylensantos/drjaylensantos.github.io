@@ -1,0 +1,16 @@
+---
+title: "Blog"
+subtitle: "Short posts, starting January 2027. Some will be about research and academia. Some won't be."
+listing:
+  contents: posts
+  sort: "date desc"
+  type: default
+  # Readers can click a category (Research, Academia, Life) in the sidebar to filter posts
+  categories: true
+  sort-ui: false
+  filter-ui: false
+  fields: [date, title, description, categories, reading-time]
+  feed: true
+page-layout: full
+title-block-banner: true
+---

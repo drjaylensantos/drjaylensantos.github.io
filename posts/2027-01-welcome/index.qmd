@@ -1,0 +1,15 @@
+---
+title: "Welcome, and what this blog is for"
+description: "What to expect here: research, academia, and some things that are neither."
+date: "2027-01-05"
+categories: [Life]
+# Drafts show when you preview the site but stay off the live site.
+# Change this to false when the post is ready to go public.
+draft: true
+---
+
+Most of my writing so far has been journal articles: slow, formal, and mostly read by other researchers. This is the opposite of that.
+
+Some posts will be about research, like what a new finding means in plain language or an R trick that saved me an afternoon. Some will be about academic life and teaching. And some won't have anything to do with psychology at all.
+
+Posts will be short. If there's something you'd like me to write about, I'd love to hear it.

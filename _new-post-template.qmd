@@ -1,0 +1,24 @@
+---
+# TO WRITE A NEW POST:
+# 1. Make a new folder inside "posts", named like 2027-02-short-title
+# 2. Copy this file into it and rename the copy to index.qmd
+# 3. Fill in the lines below, write your post under the dashes, and save
+title: "Your post title"
+description: "One sentence that shows up on the blog page."
+date: "2027-02-01"
+categories: [Research]   # use Research, Academia or Life
+draft: false
+---
+
+Start writing here. Regular text is just text.
+
+## A subheading looks like this
+
+You can make **bold** and *italic* text, add [a link](https://example.org), and include R code:
+
+```{r}
+#| echo: true
+summary(cars)
+```
+
+To add an image, put the file in this post's folder and write: ![Caption](my-figure.png)

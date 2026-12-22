@@ -1,0 +1,41 @@
+project:
+  type: website
+
+website:
+  title: "Jaylen Santos"
+  # After your site is live, put its address here (this also makes the blog's RSS feed work):
+  site-url: "https://drjaylensantos.github.io"
+  description: "Jaylen (Jay) Santos, MA: developmental psychology researcher studying health disparities among LGBTQ+ youth."
+  navbar:
+    left:
+      - href: index.qmd
+        text: About
+      - href: publications.qmd
+        text: Publications
+      - href: blog.qmd
+        text: Blog
+    # To add icon links on the right side of the menu bar: replace the addresses below,
+    # then delete the # at the start of each line (including the "right:" line).
+    # right:
+      # - icon: envelope
+      #   href: "mailto:YOUR-EMAIL@umn.edu"
+      #   aria-label: Email
+      # - icon: mortarboard
+      #   href: "https://scholar.google.com/citations?user=YOUR-ID"
+      #   aria-label: Google Scholar
+      # - icon: linkedin
+      #   href: "https://www.linkedin.com/in/YOUR-NAME"
+      #   aria-label: LinkedIn
+      # Once site-url is filled in above, turn on the blog's RSS feed link too:
+      # - icon: rss
+      #   href: blog.xml
+      #   aria-label: Blog RSS feed
+  page-footer:
+    left: "© 2027 Jaylen Santos"
+    right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme: [cosmo, styles.scss]
+    toc: false
+    smooth-scroll: true

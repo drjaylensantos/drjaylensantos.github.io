@@ -1,0 +1,4 @@
+# Settings shared by every blog post
+author: "Jaylen Santos"
+title-block-banner: true
+freeze: true

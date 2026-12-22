@@ -1,0 +1,102 @@
+---
+pagetitle: "Jaylen Santos"
+page-layout: full
+---
+
+::: {.band .hero .column-screen}
+::: inner
+:::: {}
+<p class="hero-name" role="heading" aria-level="1">Jaylen (Jay) Santos, MA</p>
+
+[I study social inequality and health across development, teach developmental psychology, and write here about research, academia, and life outside of both.]{.lede}
+
+::: tags
+[PhD candidate, University of Minnesota]{} [Developmental psychology]{}
+:::
+
+[About me](#about){.btn-main} [Read the blog](blog.qmd){.btn-ghost}
+::::
+
+<!-- HEADSHOT: to change the photo, replace images/headshot.jpg with a new square photo of the same name -->
+<div class="photo"><div class="face"><img src="images/headshot.jpg" alt="Jaylen Santos smiling, in a gray suit and blue tie, in front of blossoming trees"></div></div>
+:::
+:::
+
+::: {.band .wash .column-screen}
+::: inner
+## About {#about}
+
+::: about-grid
+:::: {}
+I'm a PhD candidate in developmental psychology at the Institute of Child Development at the University of Minnesota, advised by Dr. Sylia Wilson. I'm a former predoctoral fellow in the Leadership Education in Adolescent Health (LEAH) program in the Division of General Pediatrics and Adolescent Health.
+
+My work broadly focuses on social inequality and the determinants of health. As a graduate research assistant in the FAMCAN lab, I examine the nuanced relationship between socioeconomic status, particularly neighborhoods, and physical and mental health outcomes. My doctoral work focuses on health disparities in substance use among sexual and gender minority youth. I'm particularly interested in the developmental timing of substance use initiation and in protective factors that stakeholders can leverage to close these gaps.
+
+Before graduate school I worked as a juvenile justice specialist in Jackson County, Oregon, where working with justice-involved youth pointed me toward developmental psychology and public health. I currently teach introductory developmental psychology at the University of Minnesota.
+::::
+
+:::: facts
+### At a glance
+
+Now
+: PhD candidate, developmental psychology, University of Minnesota (expected May 2027)
+
+Dissertation
+: Developmental trajectories, risk, and protective factors for substance use among sexual and gender minority youth
+
+Fellowship
+: LEAH predoctoral fellow, 2025–26
+
+Education
+: MA, Developmental Psychology, University of Minnesota, 2025
+: BS, Psychology and Criminology, summa cum laude, Southern Oregon University, 2022
+
+Honors
+: Poster award finalist, Society for Research in Psychopathology, 2026
+: Three-Minute Thesis winner, UMN Pediatrics research symposium, 2026
+
+Methods
+: Longitudinal modeling, survival analysis, multiple imputation, meta-analysis, R
+
+Teaching
+: Introductory developmental psychology
+::::
+:::
+:::
+:::
+
+::: {.band .column-screen}
+::: inner
+## Research {#research}
+
+::: areas
+:::: area
+### Neighborhoods and health
+How socioeconomic status, and neighborhood conditions in particular, shape physical and mental health outcomes, including building neighborhood deprivation measures that match the time period being studied.
+::::
+
+:::: area
+### Timing of substance use
+When sexual and gender minority youth first try alcohol, nicotine and cannabis compared with their peers, and why the gap opens when it does, using survival analysis in the ABCD Study.
+::::
+
+:::: area
+### Protective factors
+What families, schools and communities can do to close health gaps, from the quantity and quality of out-of-school activities to family and peer norms.
+::::
+:::
+
+::: impact
+### From findings to policy
+In May 2026 I turned our out-of-school activities findings into a policy brief for Minnesota legislators and pediatricians, calling for training for adult volunteers in youth spaces on supporting diverse students. The brief has since circulated among pediatric clinicians and been adapted into a paper for general pediatricians.
+:::
+:::
+:::
+
+::: {.band .wash .column-screen}
+::: inner
+## Contact {#contact}
+
+Whether it's about research, teaching, or something you read on the blog, I'd love to hear from you. The best way to reach me is by email at **YOUR-EMAIL\@umn.edu**.
+:::
+:::
