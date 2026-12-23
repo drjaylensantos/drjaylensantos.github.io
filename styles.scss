@@ -26,6 +26,13 @@ $headings-font-weight: 400;
 $font-size-base: 1.03rem;
 
 /*-- scss:rules --*/
+/* The heading font only comes in one weight. Keep browsers from faking a bold version, which looks jagged. */
+h1, h2, h3, h4, .h1, .h2, .h3, .title, .navbar-brand, .navbar-title, .hero-name, .listing-title {
+  font-weight: 400 !important;
+  font-synthesis: none;
+  letter-spacing: 0;
+}
+body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
 h1, h2, h3 { line-height: 1.1; }
 h2 { font-size: clamp(1.5rem, 2.6vw, 1.9rem); border-bottom: none; margin-top: 2rem; }
 .band h2 { font-size: clamp(1.9rem, 3.6vw, 2.6rem); margin-top: 0; }

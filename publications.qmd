@@ -1,5 +1,5 @@
 ---
-title: "Publications and presentations"
+title: "Publications"
 ---
 
 <!--
@@ -40,138 +40,40 @@ Eisenberg, M. E., Watson, R. J., Eadeh, H. M., **Santos, J.**, & Gower, A. L. (2
 Mohan, A., Iacono, W. G., McGue, M., Nelson, K. M., Roisman, G. I., **Santos, J.**, Wilson, S., & Schaefer, J. D. (2026). Socioeconomic consequences of childhood attention-deficit/hyperactivity disorder: A longitudinal twin study. *Journal of the American Academy of Child & Adolescent Psychiatry*. [doi.org/10.1016/j.jaac.2026.03.012](https://doi.org/10.1016/j.jaac.2026.03.012) [Open access]{.status}
 :::
 
-## Under review
+## Works in progress
 
 ::: pub
 [ ]{.yr}
 
-Brand, K., Mohan, A., **Santos, J.**, … Schaefer, J. D.. From protection to risk: A longitudinal study of childhood socioeconomic status and the alcohol harm paradox. [Under review]{.status}
-:::
-
-## In preparation
-
-::: pub
-[ ]{.yr}
-
-**Santos, J.**, & Wilson, S.. Externalizing behaviors in sexual and gender minority youth: A systematic review and meta-analysis. [In preparation]{.status}
+Brand, K., Mohan, A., **Santos, J.**, … Schaefer, J. D. From protection to risk: A longitudinal study of childhood socioeconomic status and the alcohol harm paradox. [Under review]{.status}
 :::
 
 ::: pub
 [ ]{.yr}
 
-**Santos, J.**, Wilson, S., & Berry, D.. Disparities in substance use initiation between LGBTQ+ and non-LGBTQ+ youth: Evidence from the ABCD Study. [In preparation]{.status}
+**Santos, J.**, & Wilson, S. Externalizing behaviors in sexual and gender minority youth: A systematic review and meta-analysis. [In preparation]{.status}
 :::
 
 ::: pub
 [ ]{.yr}
 
-Banegas, J., Fung, M. H., **Santos, J.**, Eisenberg, M. E., Roholt, R. V., & Gower, A. L.. Trends across a decade: Peer support and mental health among Latine youth, 2016–2025. [In preparation]{.status}
+**Santos, J.**, Wilson, S., & Berry, D. Disparities in substance use initiation between LGBTQ+ and non-LGBTQ+ youth: Evidence from the ABCD Study. [In preparation]{.status}
 :::
 
 ::: pub
 [ ]{.yr}
 
-Martinez, M., Mohan, A., **Santos, J.**, … Schaefer, J. D.. Neighborhood effects on early mental health at age 11: Evidence from Minnesota twins using a movers design. [In preparation]{.status}
+Banegas, J., Fung, M. H., **Santos, J.**, Eisenberg, M. E., Roholt, R. V., & Gower, A. L. Trends across a decade: Peer support and mental health among Latine youth, 2016–2025. [In preparation]{.status}
 :::
 
 ::: pub
 [ ]{.yr}
 
-Rea-Sandin, G., Brand, K., Schaefer, J., **Santos, J.**, … Wilson, S.. Beyond the hangover: The long-term socioeconomic consequences of alcohol use disorder. [In preparation]{.status}
-:::
-
-## Poster presentations
-
-::: pub
-[2027]{.yr}
-
-**Santos, J.**, Gower, A. L., Kaja, S. M., & Eisenberg, M. (2027). Quantity and quality of outside of schooltime activities and substance use among Minnesota's LGBTQ+ students. *Society for Research in Child Development, Atlanta, GA*. [Submitted]{.status}
+Martinez, M., Mohan, A., **Santos, J.**, … Schaefer, J. D. Neighborhood effects on early mental health at age 11: Evidence from Minnesota twins using a movers design. [In preparation]{.status}
 :::
 
 ::: pub
-[2026]{.yr}
+[ ]{.yr}
 
-**Santos, J.**, Berry, D., & Wilson, S. (2026). Developmental timing of substance use initiation in sexual and gender minority youth in the ABCD Study. *Society for Research in Psychopathology, Columbus, OH*. [Poster award finalist]{.status}
-:::
-
-::: pub
-[2026]{.yr}
-
-Brand, K., Mohan, A., Nelson, K. M., **Santos, J.**, … Schaefer, J. D. (2026). Early gaps, shifting patterns: Socioeconomic status and alcohol, cannabis, and tobacco trajectories from ages 14–24 in a longitudinal sample. *Society for Research in Psychopathology, Columbus, OH*.
-:::
-
-::: pub
-[2026]{.yr}
-
-Mohan, A., Berry, D., Iacono, W. G., McGue, M., Nelson, K., Roisman, G. I., **Santos, J.**, Wilson, S., & Schaefer, J. D. (2026). From disadvantage to diploma: Tracing socioeconomic pathways through ADHD to educational outcomes. *American Academy of Child & Adolescent Psychiatry, Chicago, IL*.
-:::
-
-::: pub
-[2026]{.yr}
-
-**Santos, J.**, Nguyen, N., Gower, A. L., & Eisenberg, M. (2026). Extracurricular quantity and quality associations with LGBTQ+ youth substance use. *SRCD Special Topic Meeting on Sexual Orientation and Gender Identity in Childhood and Adolescence, Utrecht, the Netherlands*.
-:::
-
-::: pub
-[2026]{.yr}
-
-**Santos, J.**, Berry, D., & Wilson, S. (2026). Developmental timing of substance use initiation in LGBQ+ youth. *SRCD Special Topic Meeting on Sexual Orientation and Gender Identity in Childhood and Adolescence, Utrecht, the Netherlands*.
-:::
-
-::: pub
-[2025]{.yr}
-
-**Santos, J.**, Roisman, G. I., & Wilson, S. (2025). Developmental trajectories of internalizing and externalizing outcomes for LGBTQ+ youth in the ABCD Study. *Society for Research in Psychopathology, Los Angeles, CA*.
-:::
-
-::: pub
-[2025]{.yr}
-
-**Santos, J.**, & Wilson, S. (2025). Internalizing and externalizing outcomes for LGBTQ+ youth in the ABCD Study. *Society for Research in Child Development, Minneapolis, MN*.
-:::
-
-::: pub
-[2024]{.yr}
-
-Reeder, E., **Santos, J.**, Taylor, J., & Santos, C. (2024). Investigating the use of a multi-attribute utility tool to attenuate bias against LGBTQ+ defendants. *American Psychology-Law Society, Los Angeles, CA*.
-:::
-
-## Paper presentations
-
-::: pub
-[2026]{.yr}
-
-Rea-Sandin, G., Schaefer, J. D., **Santos, J.**, McGue, M., Vrieze, S., & Wilson, S. (2026). Disentangling the links between socioeconomic status and alcohol use disorder: Evidence from a cotwin control study. *Behavior Genetics Association, Amsterdam, the Netherlands*.
-:::
-
-::: pub
-[2025]{.yr}
-
-Rea-Sandin, G., Schaefer, J. D., Dumornay, N. M., **Santos, J.**, Vrieze, S., & Wilson, S. (2025). Associations between youth-reported familism and substance use in early adolescence: A cotwin control study. *Behavior Genetics Association, Atlanta, GA*.
-:::
-
-::: pub
-[2024]{.yr}
-
-Wilson, S., Rea-Sandin, G., Schaefer, J., Nelson, K., **Santos, J.**, … (2024). Linking childhood socioeconomic disadvantage to substance initiation and use in adolescence and adulthood via multimodal indicators of self-regulation. *Society for Research in Psychopathology, Montreal, Canada*.
-:::
-
-## Talks
-
-::: pub
-[2026]{.yr}
-
-**Santos, J.** (2026). Three-Minute Thesis: Developmental perspectives of substance use in LGBTQ+ youth. *Pediatric Research, Education and Scholarship Symposium, University of Minnesota Department of Pediatrics*. [Winning presentation]{.status}
-:::
-
-::: pub
-[2026]{.yr}
-
-Banegas, J., Fung, M. H., **Santos, J.**, Eisenberg, M. E., Roholt, R. V., & Gower, A. L. (2026). Trends across a decade: Peer support and mental health among Latine youth, 2016–2025. *Pediatric Research, Education and Scholarship Symposium, University of Minnesota Department of Pediatrics*.
-:::
-
-::: pub
-[2025]{.yr}
-
-**Santos, J.**, & Wilson, S. (2025). Preliminary findings of developmental trajectories of internalizing and externalizing in LGBTQ+ youth. *Institute of Child Development Colloquium Series, University of Minnesota*.
+Rea-Sandin, G., Brand, K., Schaefer, J., **Santos, J.**, … Wilson, S. Beyond the hangover: The long-term socioeconomic consequences of alcohol use disorder. [In preparation]{.status}
 :::
