@@ -1,6 +1,6 @@
 ---
 title: "Blog"
-subtitle: "Short posts, starting January 2027. Some will be about research and academia. Some won't be."
+subtitle: "Academic insights, personal essays, and everything in between. Starting January 2027."
 listing:
   contents: posts
   sort: "date desc"

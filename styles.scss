@@ -61,6 +61,7 @@ main.content { margin-top: 0; }
 
 .about-grid { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 4rem); }
 .about-grid p { max-width: 66ch; }
+.about-art { width: 100%; max-width: 440px; height: auto; display: block; border-radius: 22px; margin: 1.6rem 0 0; }
 .facts { background: #fff; border-radius: 22px; padding: 1.6rem; align-self: start; }
 .facts dt { font-size: .875rem; color: $mute; font-weight: 400; }
 .facts dd { font-weight: 500; margin-bottom: .9rem; }
@@ -75,6 +76,13 @@ main.content { margin-top: 0; }
 .impact { margin-top: 1.2rem; border: 1.5px solid $line; border-radius: 22px; padding: 1.6rem; }
 .impact h3 { color: $accent; margin-top: 0; }
 .impact p { margin: 0; }
+
+/* Contact buttons */
+.contact-btns { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.2rem; }
+.cbtn { display: inline-flex; align-items: center; gap: .5rem; min-height: 46px; padding: 0 1.4rem; border-radius: 99px; background: $sky; color: $ink; font-weight: 600; text-decoration: none; }
+.cbtn:nth-child(2) { background: $green; }
+.cbtn:hover, .cbtn:focus-visible { color: $ink; outline: 2px solid $accent; outline-offset: 2px; }
+.email-shown { margin-top: .8rem; }
 
 /* Publications page */
 .pub { display: grid; grid-template-columns: 4.5rem minmax(0, 1fr); gap: 1rem; padding: 1rem 0; border-bottom: 1px solid $line; }

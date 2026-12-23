@@ -10,10 +10,6 @@ page-layout: full
 
 [I study social inequality and health across development, teach developmental psychology, and write here about research, academia, and life outside of both.]{.lede}
 
-::: tags
-[PhD candidate, University of Minnesota]{} [Developmental psychology]{}
-:::
-
 [About me](#about){.btn-main} [Read the blog](blog.qmd){.btn-ghost}
 ::::
 
@@ -33,6 +29,8 @@ I'm a PhD candidate in developmental psychology at the Institute of Child Develo
 My work broadly focuses on social inequality and the determinants of health. As a graduate research assistant in the FAMCAN lab, I examine the nuanced relationship between socioeconomic status, particularly neighborhoods, and physical and mental health outcomes. My doctoral work focuses on health disparities in substance use among sexual and gender minority youth. I'm particularly interested in the developmental timing of substance use initiation and in protective factors that stakeholders can leverage to close these gaps.
 
 Before graduate school I worked as a juvenile justice specialist in Jackson County, Oregon, where working with justice-involved youth pointed me toward developmental psychology and public health. I currently teach introductory developmental psychology at the University of Minnesota.
+
+<img class="about-art" src="images/about-graphic.svg" alt="Illustration of a magnifying glass over two young people on a neighborhood map, surrounded by icons for neighborhoods, mental health, substance use and protective factors">
 ::::
 
 :::: facts
@@ -44,16 +42,9 @@ Now
 Dissertation
 : Developmental trajectories, risk, and protective factors for substance use among sexual and gender minority youth
 
-Fellowship
-: LEAH predoctoral fellow, 2025–26
-
 Education
 : MA, Developmental Psychology, University of Minnesota, 2025
 : BS, Psychology and Criminology, summa cum laude, Southern Oregon University, 2022
-
-Honors
-: Poster award finalist, Society for Research in Psychopathology, 2026
-: Three-Minute Thesis winner, UMN Pediatrics research symposium, 2026
 
 Methods
 : Longitudinal modeling, survival analysis, multiple imputation, meta-analysis, R
@@ -97,6 +88,26 @@ In May 2026 I turned our out-of-school activities findings into a policy brief f
 ::: inner
 ## Contact {#contact}
 
-Whether it's about research, teaching, or something you read on the blog, I'd love to hear from you. The best way to reach me is by email at **YOUR-EMAIL\@umn.edu**.
+Whether it's about research, teaching, or something you read on the blog, I'd love to hear from you.
+
+<!-- CONTACT BUTTONS: the first link is your LinkedIn. The email is put together
+     by the script at the bottom of this page, which keeps it out of reach of spam bots. -->
+<div class="contact-btns">
+<a class="cbtn" href="https://www.linkedin.com/in/jaylen-santos-112603175" target="_blank" rel="noopener"><i class="bi bi-linkedin" aria-hidden="true"></i> LinkedIn</a>
+<a class="cbtn" id="email-btn" href="#contact"><i class="bi bi-envelope" aria-hidden="true"></i> Email</a>
+</div>
+<p id="email-shown" class="email-shown" aria-live="polite"></p>
+
+<script>
+(function(){
+  var u = "jaylenasantos1", d = "gmail.com", a = u + "@" + d;
+  var b = document.getElementById("email-btn"), out = document.getElementById("email-shown");
+  b.addEventListener("click", function(e){
+    e.preventDefault();
+    out.innerHTML = '<a href="mailto:' + a + '">' + a + '</a>';
+    window.location.href = "mailto:" + a;
+  });
+})();
+</script>
 :::
 :::
