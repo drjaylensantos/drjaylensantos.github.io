@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Illustration: a magnifying glass over two young people on a neighborhood map, surrounded by four labeled icons for neighborhoods, mental health, substance use and protective factors">
+  <rect width="600" height="450" rx="28" fill="#ffffff"/>
+  <rect x="14" y="14" width="572" height="422" rx="24" fill="#d8efdc"/>
+  <!-- streets -->
+  <g stroke="#ffffff" stroke-linecap="round">
+    <path d="M14 226 H586" stroke-width="18"/>
+    <path d="M300 14 V436" stroke-width="18"/>
+    <path d="M14 226 H586 M300 14 V436" stroke="#c4e5cc" stroke-width="2" stroke-dasharray="10 12"/>
+  </g>
+  <!-- neighborhood along the top street: homes of different sizes -->
+  <g>
+    <rect x="214" y="58" width="34" height="56" rx="4" fill="#a9c4d8"/>
+    <g fill="#ffffff" opacity=".85"><rect x="220" y="66" width="8" height="8" rx="1"/><rect x="234" y="66" width="8" height="8" rx="1"/><rect x="220" y="82" width="8" height="8" rx="1"/><rect x="234" y="82" width="8" height="8" rx="1"/><rect x="220" y="98" width="8" height="8" rx="1"/><rect x="234" y="98" width="8" height="8" rx="1"/></g>
+    <path d="M254 114 V92 l16 -13 l16 13 V114Z" fill="#f2b880"/><rect x="265" y="100" width="10" height="14" rx="1" fill="#2d6a8e"/>
+    <path d="M318 114 V88 l22 -18 l22 18 V114Z" fill="#ffffff"/><path d="M314 90 l26 -22 l26 22" fill="none" stroke="#2d6a8e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><rect x="334" y="98" width="12" height="16" rx="1" fill="#2d6a8e"/>
+    <circle cx="376" cy="100" r="12" fill="#7cc39a"/><rect x="374" y="108" width="4" height="8" fill="#8a6a4f"/>
+  </g>
+
+  <!-- tile: neighborhoods (top left) -->
+  <g>
+    <rect x="34" y="34" width="168" height="160" rx="18" fill="#ffffff"/>
+    <rect x="56" y="70" width="30" height="62" rx="4" fill="#a9c4d8"/>
+    <g fill="#ffffff"><rect x="61" y="78" width="8" height="8" rx="1"/><rect x="73" y="78" width="8" height="8" rx="1"/><rect x="61" y="94" width="8" height="8" rx="1"/><rect x="73" y="94" width="8" height="8" rx="1"/><rect x="61" y="110" width="8" height="8" rx="1"/><rect x="73" y="110" width="8" height="8" rx="1"/></g>
+    <path d="M92 132 V108 l18 -15 l18 15 V132Z" fill="#f2b880"/><rect x="104" y="116" width="11" height="16" rx="1" fill="#2d6a8e"/>
+    <path d="M134 132 V102 l20 -17 l20 17 V132Z" fill="#d9eaf7"/><path d="M130 104 l24 -21 l24 21" fill="none" stroke="#2d6a8e" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/><rect x="148" y="114" width="12" height="18" rx="1" fill="#2d6a8e"/>
+    <rect x="50" y="132" width="136" height="6" rx="3" fill="#bfe3c8"/>
+    <text x="118" y="170" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#1c2a30">Neighborhoods</text>
+  </g>
+
+  <!-- tile: mental health (top right) -->
+  <g>
+    <rect x="398" y="34" width="168" height="160" rx="18" fill="#ffffff"/>
+    <path d="M462 140 V126 c-20 -4 -32 -22 -30 -42 c2 -24 24 -40 48 -38 c24 2 40 22 38 44 l10 16 l-10 4 v12 c0 8 -6 12 -14 12 h-8 v12 Z" fill="#d9eaf7"/>
+    <path d="M475 96 c-6 -11 -24 -9 -24 6 c0 13 24 24 24 24 s24 -11 24 -24 c0 -15 -18 -17 -24 -6z" fill="#f6b8b0"/>
+    <circle cx="532" cy="60" r="5" fill="#7fbfa0"/><circle cx="544" cy="48" r="7" fill="#7fbfa0"/>
+    <text x="482" y="170" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#1c2a30">Mental health</text>
+  </g>
+
+  <!-- tile: substance use (bottom left) -->
+  <g>
+    <rect x="34" y="256" width="168" height="160" rx="18" fill="#ffffff"/>
+    <!-- glass -->
+    <path d="M58 290 h32 l-4 30 c-1 8 -6 12 -12 12 c-6 0 -11 -4 -12 -12 Z" fill="#d9eaf7" stroke="#2d6a8e" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M61 306 h26 l-2 14 c-1 6 -5 9 -11 9 c-6 0 -10 -3 -11 -9 Z" fill="#f2b880"/>
+    <path d="M74 332 v18 M64 352 h20" stroke="#2d6a8e" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- cannabis leaf -->
+    <g transform="translate(120 334)" fill="#7cc39a">
+      <ellipse cx="0" cy="-22" rx="6" ry="22"/>
+      <ellipse cx="0" cy="-20" rx="5.5" ry="19" transform="rotate(-35)"/>
+      <ellipse cx="0" cy="-20" rx="5.5" ry="19" transform="rotate(35)"/>
+      <ellipse cx="0" cy="-16" rx="4.5" ry="15" transform="rotate(-72)"/>
+      <ellipse cx="0" cy="-16" rx="4.5" ry="15" transform="rotate(72)"/>
+      <rect x="-1.5" y="0" width="3" height="18" rx="1.5" fill="#5fae84"/>
+    </g>
+    <!-- vape pen -->
+    <g transform="rotate(-20 168 322)">
+      <rect x="160" y="290" width="16" height="56" rx="6" fill="#a9c4d8"/>
+      <rect x="163" y="280" width="10" height="14" rx="3" fill="#2d6a8e"/>
+      <rect x="164" y="318" width="8" height="12" rx="2" fill="#ffffff"/>
+    </g>
+    <text x="118" y="392" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#1c2a30">Substance use</text>
+  </g>
+
+  <!-- tile: protective factors (bottom right) -->
+  <g>
+    <rect x="398" y="256" width="168" height="160" rx="18" fill="#ffffff"/>
+    <path d="M482 278 l38 13 v22 c0 22 -17 36 -38 44 c-21 -8 -38 -22 -38 -44 v-22 Z" fill="#2d6a8e"/>
+    <path d="M482 338 V310" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round"/><path d="M482 318 c-4 -14 -16 -18 -26 -16 c2 12 12 18 26 16z" fill="#bfe3c8"/><path d="M482 310 c4 -14 16 -18 26 -16 c-2 12 -12 18 -26 16z" fill="#7fbfa0"/>
+    <text x="482" y="392" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#1c2a30">Protective factors</text>
+  </g>
+
+  <!-- magnifying glass over two young people -->
+  <g>
+    <rect x="289" y="312" width="24" height="86" rx="12" transform="rotate(-18 301 312)" fill="#1c2a30"/>
+    <circle cx="300" cy="226" r="92" fill="#f3f8fc"/>
+    <circle cx="300" cy="226" r="92" fill="none" stroke="#2d6a8e" stroke-width="15"/>
+    <circle cx="300" cy="226" r="78" fill="none" stroke="#d9eaf7" stroke-width="5"/>
+    <path d="M238 192 a68 68 0 0 1 40 -38" stroke="#ffffff" stroke-width="8" stroke-linecap="round" fill="none"/>
+    <ellipse cx="300" cy="290" rx="62" ry="6" fill="#d9eaf7"/>
+    <rect x="250" y="234" width="42" height="56" rx="19" fill="#f2b880"/>
+    <circle cx="271" cy="214" r="21" fill="#c68e63"/>
+    <path d="M250 210 c2 -25 44 -27 42 0 c-8 -10 -32 -12 -42 0z" fill="#2b2320"/>
+    <rect x="308" y="228" width="44" height="62" rx="20" fill="#7fbfa0"/>
+    <circle cx="330" cy="206" r="22" fill="#f1c9a5"/>
+    <path d="M308 204 c2 -27 46 -29 44 2 c-6 -12 -15 -15 -23 -15 c-10 0 -17 5 -21 13z" fill="#a0522d"/>
+    <path d="M292 258 h16" stroke="#f1c9a5" stroke-width="10" stroke-linecap="round"/>
+    <g fill="#2b2320"><circle cx="264" cy="212" r="2.4"/><circle cx="278" cy="212" r="2.4"/><circle cx="323" cy="204" r="2.5"/><circle cx="337" cy="204" r="2.5"/></g>
+    <path d="M264 222 q7 6 14 0" stroke="#5a3a26" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+    <path d="M322 214 q8 6 16 0" stroke="#7a4a32" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>
